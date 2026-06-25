@@ -1,0 +1,17 @@
+/node_modules
+/.next
+/out
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# Local data / runtime
+/data
+/.env
+/.env.local
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+.DS_Store
